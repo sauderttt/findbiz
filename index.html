@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FindBiz - Discover, Connect & Grow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+    <nav
+      class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-lg shadow-sm z-50 transition-all duration-300"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold text-blue-600 tracking-tight">FindBiz</h1>
+
+        <ul class="hidden md:flex gap-8 font-medium text-slate-600">
+          <li>
+            <a href="#home" class="hover:text-blue-600 transition">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="hover:text-blue-600 transition">About</a>
+          </li>
+          <li>
+            <a href="#categories" class="hover:text-blue-600 transition"
+              >Categories</a
+            >
+          </li>
+          <li>
+            <a href="#businesses" class="hover:text-blue-600 transition"
+              >Businesses</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="hover:text-blue-600 transition"
+              >Contact</a
+            >
+          </li>
+        </ul>
+
+        <button
+          class="hidden md:block bg-blue-600 text-white px-6 py-2.5 rounded-full hover:bg-blue-700 font-medium transition shadow-sm"
+        >
+          Join Now
+        </button>
+
+        <button
+          id="mobile-toggle"
+          class="block md:hidden text-slate-700 focus:outline-none"
+          aria-label="Toggle Navigation Menu"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+      </div>
+
+      <div
+        id="mobile-drawer"
+        class="hidden md:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3 shadow-xl"
+      >
+        <a
+          href="#home"
+          class="block font-medium text-slate-600 hover:text-blue-600"
+          >Home</a
+        >
+        <a
+          href="#about"
+          class="block font-medium text-slate-600 hover:text-blue-600"
+          >About</a
+        >
+        <a
+          href="#categories"
+          class="block font-medium text-slate-600 hover:text-blue-600"
+          >Categories</a
+        >
+        <a
+          href="#businesses"
+          class="block font-medium text-slate-600 hover:text-blue-600"
+          >Businesses</a
+        >
+        <a
+          href="#contact"
+          class="block font-medium text-slate-600 hover:text-blue-600"
+          >Contact</a
+        >
+        <button
+          class="w-full bg-blue-600 text-white px-5 py-2.5 rounded-full font-medium mt-2"
+        >
+          Join Now
+        </button>
+      </div>
+    </nav>
+
+    <section id="home" class="pt-36 pb-24 lg:pt-44 lg:pb-32">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center"
+      >
+        <div>
+          <span
+            class="inline-block bg-blue-100 text-blue-600 px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide"
+          >
+            Business Discovery Platform
+          </span>
+
+          <h1
+            class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mt-6 tracking-tight text-slate-900"
+          >
+            Find Trusted <span class="text-blue-600">Businesses</span> Near You
+          </h1>
+
+          <p class="text-gray-600 mt-6 text-lg leading-relaxed max-w-xl">
+            Discover local businesses, connect with entrepreneurs, and grow your
+            network through one powerful platform.
+          </p>
+
+          <div
+            class="bg-white shadow-xl rounded-2xl p-3 mt-8 flex flex-col sm:flex-row gap-3 border border-slate-100"
+          >
+            <input
+              id="search-input"
+              type="text"
+              placeholder="Type standard tags (e.g. bakery, tech)..."
+              class="flex-1 bg-slate-50 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500/20 text-slate-700"
+            />
+            <button
+              id="search-action"
+              class="bg-gradient-to-r from-blue-600 to-cyan-500 hover:opacity-95 text-white px-8 py-3 rounded-xl font-medium shadow-md transition whitespace-nowrap"
+            >
+              Search
+            </button>
+          </div>
+
+          <div class="flex flex-wrap gap-4 mt-8">
+            <a
+              href="#businesses"
+              class="bg-gradient-to-r from-blue-600 to-cyan-500 hover:opacity-95 text-white px-7 py-3 rounded-full font-medium shadow-md text-center"
+            >
+              Explore Now
+            </a>
+            <button
+              class="border-2 border-blue-600 text-blue-600 px-7 py-2.5 rounded-full font-medium hover:bg-blue-50 transition"
+            >
+              Register Business
+            </button>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div
+            class="absolute inset-0 bg-gradient-to-tr from-blue-600 to-cyan-400 rounded-3xl opacity-10 blur-2xl transform rotate-3"
+          ></div>
+          <img
+            src="bussiness.jpg.jpg"
+            alt="FindBiz Ecosystem Platform Showcase"
+            class="rounded-3xl shadow-2xl w-full object-cover relative z-10 border border-slate-100"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div
+            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-100/50 text-center"
+          >
+            <h2 class="text-4xl md:text-5xl font-extrabold text-blue-600">
+              500+
+            </h2>
+            <p
+              class="mt-2 font-medium text-gray-500 uppercase tracking-wider text-xs"
+            >
+              Businesses
+            </p>
+          </div>
+          <div
+            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-100/50 text-center"
+          >
+            <h2 class="text-4xl md:text-5xl font-extrabold text-blue-600">
+              1500+
+            </h2>
+            <p
+              class="mt-2 font-medium text-gray-500 uppercase tracking-wider text-xs"
+            >
+              Customers
+            </p>
+          </div>
+          <div
+            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-100/50 text-center"
+          >
+            <h2 class="text-4xl md:text-5xl font-extrabold text-blue-600">
+              50+
+            </h2>
+            <p
+              class="mt-2 font-medium text-gray-500 uppercase tracking-wider text-xs"
+            >
+              Categories
+            </p>
+          </div>
+          <div
+            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-100/50 text-center"
+          >
+            <h2 class="text-4xl md:text-5xl font-extrabold text-blue-600">
+              98%
+            </h2>
+            <p
+              class="mt-2 font-medium text-gray-500 uppercase tracking-wider text-xs"
+            >
+              Satisfaction
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white border-y border-slate-100">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div class="relative order-2 md:order-1">
+          <img
+            src="startup.jpg (2).jpg"
+            alt="Team discussing localized analytics directory framework"
+            class="rounded-3xl shadow-xl border border-slate-100"
+          />
+        </div>
+
+        <div class="order-1 md:order-2">
+          <span
+            class="text-blue-600 font-bold tracking-wider text-sm uppercase"
+          >
+            ABOUT FINDBIZ
+          </span>
+          <h2
+            class="text-3xl md:text-4xl font-bold mt-4 text-slate-900 tracking-tight"
+          >
+            Helping Businesses Grow Online
+          </h2>
+          <p class="text-gray-600 mt-6 leading-relaxed text-lg">
+            FindBiz is a modern platform designed to help business owners
+            showcase their services transparently while empowering consumers to
+            discover vetted operations right within their visual vicinity.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+            <div
+              class="flex items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-100"
+            >
+              <span class="text-xl text-blue-600">✓</span>
+              <p class="font-medium text-sm text-slate-700">Easy Discovery</p>
+            </div>
+            <div
+              class="flex items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-100"
+            >
+              <span class="text-xl text-blue-600">✓</span>
+              <p class="font-medium text-sm text-slate-700">
+                Verified Listings
+              </p>
+            </div>
+            <div
+              class="flex items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-100"
+            >
+              <span class="text-xl text-blue-600">✓</span>
+              <p class="font-medium text-sm text-slate-700">Trusted Reviews</p>
+            </div>
+            <div
+              class="flex items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-100"
+            >
+              <span class="text-xl text-blue-600">✓</span>
+              <p class="font-medium text-sm text-slate-700">
+                Fast Architecture
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="how-it-works"
+      class="py-24 bg-slate-50 border-b border-slate-100"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div>
+          <span
+            class="text-blue-600 font-bold tracking-wider text-sm uppercase"
+          >
+            HOW IT WORKS
+          </span>
+
+          <h2
+            class="text-3xl md:text-4xl font-bold mt-4 text-slate-900 tracking-tight"
+          >
+            Grow Your Business In 3 Simple Steps
+          </h2>
+
+          <p class="text-gray-600 mt-6 text-lg leading-relaxed max-w-xl">
+            FindBiz makes it easy for business owners to showcase their
+            services, gather social proof, and securely connect with target
+            customers.
+          </p>
+
+          <div class="space-y-6 mt-10">
+            <div
+              class="flex gap-4 p-4 rounded-2xl transition duration-300 hover:bg-white hover:shadow-sm group"
+            >
+              <div
+                class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-md group-hover:scale-110 transition duration-300"
+              >
+                1
+              </div>
+              <div>
+                <h3
+                  class="font-bold text-lg text-slate-900 group-hover:text-blue-600 transition"
+                >
+                  Create Your Profile
+                </h3>
+                <p class="text-gray-500 text-sm mt-1">
+                  Register your organization parameters, upload operational
+                  hours, and add your brand's unique portfolio assets.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="flex gap-4 p-4 rounded-2xl transition duration-300 hover:bg-white hover:shadow-sm group"
+            >
+              <div
+                class="w-12 h-12 bg-cyan-500 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-md group-hover:scale-110 transition duration-300"
+              >
+                2
+              </div>
+              <div>
+                <h3
+                  class="font-bold text-lg text-slate-900 group-hover:text-cyan-600 transition"
+                >
+                  Get Discovered
+                </h3>
+                <p class="text-gray-500 text-sm mt-1">
+                  Customers filter your business organically right inside
+                  localized geographic lookup parameters and categories indices.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="flex gap-4 p-4 rounded-2xl transition duration-300 hover:bg-white hover:shadow-sm group"
+            >
+              <div
+                class="w-12 h-12 bg-emerald-500 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-md group-hover:scale-110 transition duration-300"
+              >
+                3
+              </div>
+              <div>
+                <h3
+                  class="font-bold text-lg text-slate-900 group-hover:text-emerald-600 transition"
+                >
+                  Grow & Connect
+                </h3>
+                <p class="text-gray-500 text-sm mt-1">
+                  Receive real-time lead submissions, collect verified customer
+                  ratings, and systematically expand your digital footprint.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-3xl opacity-10 blur-2xl transform -rotate-3"
+          ></div>
+          <img
+            src="workspace.jpg.jpg"
+            alt="Workspace analytics showing performance metrics data illustration"
+            class="rounded-3xl shadow-2xl w-full object-cover relative z-10 border border-slate-200/60"
+          />
+        </div>
+      </div>
+    </section>
+    <section
+      id="success-story"
+      class="py-24 bg-white border-b border-slate-100"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div class="relative order-2 md:order-1">
+          <div
+            class="absolute inset-0 bg-gradient-to-tr from-blue-600 to-cyan-500 rounded-3xl opacity-10 blur-2xl transform rotate-2"
+          ></div>
+          <img
+            src="enterprenuer.jpg.jpg"
+            alt="Smiling entrepreneur managing successful storefront operations"
+            class="rounded-3xl shadow-2xl w-full object-cover relative z-10 border border-slate-100"
+          />
+        </div>
+
+        <div class="order-1 md:order-2">
+          <span
+            class="text-blue-600 font-bold tracking-wider text-sm uppercase"
+          >
+            SUCCESS STORY
+          </span>
+
+          <h2
+            class="text-3xl md:text-4xl font-bold mt-4 text-slate-900 tracking-tight"
+          >
+            Turning Small Businesses Into Success Stories
+          </h2>
+
+          <p class="text-gray-600 mt-6 text-lg leading-relaxed max-w-xl">
+            FindBiz has helped entrepreneurs reach more customers, build
+            stronger brands, and grow their businesses faster through increased
+            online visibility.
+          </p>
+
+          <div
+            class="bg-gradient-to-br from-slate-50 to-slate-100/50 p-8 rounded-3xl mt-8 border border-slate-200/60 relative group hover:shadow-md transition duration-300"
+          >
+            <span
+              class="absolute top-4 right-6 text-6xl text-blue-200/50 font-serif pointer-events-none select-none"
+              >“</span
+            >
+
+            <p
+              class="text-lg italic text-slate-700 relative z-10 leading-relaxed"
+            >
+              "Since joining FindBiz, my business has attracted more customers
+              and expanded beyond my local area. The platform made it easier for
+              people to discover and trust my services."
+            </p>
+
+            <div class="mt-6 flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-blue-600/10 flex items-center justify-center font-bold text-blue-600 text-sm"
+              >
+                SJ
+              </div>
+              <div>
+                <h4 class="font-bold text-base text-slate-900">
+                  Saudat usman
+                </h4>
+                <p class="text-slate-500 text-xs font-medium">
+                  Small Business Owner
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="mt-8 bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-8 py-3.5 rounded-full font-semibold shadow-lg shadow-blue-500/10 hover:opacity-95 transition transform hover:scale-[1.01]"
+          >
+            Join Our Community
+          </button>
+        </div>
+      </div>
+    </section>
+    <section
+      id="categories"
+      class="py-24 bg-slate-50 border-b border-slate-100 reveal opacity-0 translate-y-10 transition-all duration-700 ease-out"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span
+            class="text-blue-600 font-bold uppercase tracking-wider text-sm"
+          >
+            Browse Categories
+          </span>
+
+          <h2
+            class="text-3xl md:text-4xl font-bold mt-3 text-slate-900 tracking-tight"
+          >
+            Find Businesses By Category
+          </h2>
+
+          <p class="text-gray-500 mt-4 max-w-2xl mx-auto text-base">
+            Explore a wide range of trusted businesses and services across
+            different industries. Click any card to filter listings.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+  
+  <!-- Food Card -->
+  <div data-category-target="food" class="category-filter-btn cursor-pointer bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center border border-slate-100 group">
+    <!-- Icon Container -->
+    <div class="h-16 flex items-center justify-center transform group-hover:scale-110 transition duration-300 select-none">
+      <img src="restuarant.jpg.jpg" alt="Food & Snacks icon" class="w-16 h-16 object-contain" />
+    </div>
+    <h3 class="text-xl font-bold mt-5 text-slate-900 group-hover:text-blue-600 transition">
+      Food & Snacks
+    </h3>
+    <p class="text-gray-500 text-sm mt-2 leading-relaxed">
+      Restaurants, boutique bakeries and micro food vendors.
+    </p>
+  </div>
+
+  <!-- Fashion Card -->
+  <div data-category-target="fashion" class="category-filter-btn cursor-pointer bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center border border-slate-100 group">
+    <div class="h-16 flex items-center justify-center transform group-hover:scale-110 transition duration-300 select-none">
+      <img src="fashion.jpg.jpg" alt="Fashion icon" class="w-16 h-16 object-contain" />
+    </div>
+    <h3 class="text-xl font-bold mt-5 text-slate-900 group-hover:text-blue-600 transition">
+      Fashion
+    </h3>
+    <p class="text-gray-500 text-sm mt-2 leading-relaxed">
+      Contemporary apparel designers, clothing brands and fashion outlets.
+    </p>
+  </div>
+
+  <!-- Technology Card -->
+  <div data-category-target="tech" class="category-filter-btn cursor-pointer bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center border border-slate-100 group">
+    <div class="h-16 flex items-center justify-center transform group-hover:scale-110 transition duration-300 select-none">
+      <img src="technology.jpg.jpg" alt="Technology icon" class="w-16 h-16 object-contain" />
+    </div>
+    <h3 class="text-xl font-bold mt-5 text-slate-900 group-hover:text-blue-600 transition">
+      Technology
+    </h3>
+    <p class="text-gray-500 text-sm mt-2 leading-relaxed">
+      Agile software companies, enterprise consulting networks and tech labs.
+    </p>
+  </div>
+
+  <!-- Beauty Card -->
+  <div data-category-target="beauty" class="category-filter-btn cursor-pointer bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center border border-slate-100 group">
+    <div class="h-16 flex items-center justify-center transform group-hover:scale-110 transition duration-300 select-none">
+      <img src="beauty.jpg.jpg" alt="Beauty icon" class="w-16 h-16 object-contain" />
+    </div>
+    <h3 class="text-xl font-bold mt-5 text-slate-900 group-hover:text-blue-600 transition">
+      Beauty
+    </h3>
+    <p class="text-gray-500 text-sm mt-2 leading-relaxed">
+      Premium local aesthetics salons, hair boutiques and skincare services.
+    </p>
+  </div>
+
+</div>
+    <!-- FEATURED BUSINESSES -->
+    <section
+      id="businesses"
+      class="py-24 bg-white border-b border-slate-100 reveal opacity-0 translate-y-10 transition-all duration-700 ease-out"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+          <span
+            class="text-blue-600 font-bold uppercase tracking-wider text-sm"
+          >
+            Featured Businesses
+          </span>
+
+          <h2
+            class="text-3xl md:text-4xl font-bold mt-3 text-slate-900 tracking-tight"
+          >
+            Top Businesses On FindBiz
+          </h2>
+
+          <p class="text-gray-500 mt-4 max-w-2xl mx-auto text-base">
+            Discover some of the highest-rated local businesses and trusted
+            partners on our platform.
+          </p>
+        </div>
+
+        <!-- Directory Responsive Listing Grid -->
+        <div
+          id="listings-wrapper"
+          class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8"
+        >
+          <!-- Card 1: Bakery -->
+          <div
+            data-biz-category="food"
+            data-biz-name="sweet bakery"
+            class="business-card bg-slate-50 rounded-3xl overflow-hidden border border-slate-100/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+          >
+            <div class="overflow-hidden h-56 relative">
+              <img
+                src="bakeryshop.jpg.jpg"
+                alt="Sweet Bakery storefront selection"
+                class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500"
+              />
+              <div
+                class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-xs font-bold text-slate-800 shadow-sm flex items-center gap-1"
+              >
+                <span class="text-amber-500"></span> 4.9
+              </div>
+            </div>
+
+            <div class="p-6">
+              <span
+                class="text-xs text-blue-600 font-semibold uppercase tracking-wider"
+              >
+                Food & Snacks
+              </span>
+              <h3 class="text-xl font-bold mt-2 text-slate-900">
+                Sweet Bakery
+              </h3>
+              <p class="text-gray-500 mt-2 text-sm leading-relaxed">
+                Fresh organic cakes, classic pastries, and delicious artisanal
+                treats baked daily.
+              </p>
+              <div
+                class="mt-4 pt-4 border-t border-slate-200/60 flex justify-between items-center"
+              >
+                <span class="text-xs font-medium text-slate-400"
+                  >Verified Partner</span
+                >
+                <span
+                  class="text-xs bg-blue-50 text-blue-600 font-medium px-2.5 py-1 rounded-md"
+                  >View Profile</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Fashion -->
+          <div
+            data-biz-category="fashion"
+            data-biz-name="fashion house"
+            class="business-card bg-slate-50 rounded-3xl overflow-hidden border border-slate-100/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+          >
+            <div class="overflow-hidden h-56 relative">
+              <img
+                src="fashionstore.jpg.jpg"
+                alt="Fashion House apparel designer showroom"
+                class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500"
+              />
+              <div
+                class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-xs font-bold text-slate-800 shadow-sm flex items-center gap-1"
+              >
+                <span class="text-amber-500"></span> 4.8
+              </div>
+            </div>
+
+            <div class="p-6">
+              <span
+                class="text-xs text-pink-600 font-semibold uppercase tracking-wider"
+              >
+                Fashion
+              </span>
+              <h3 class="text-xl font-bold mt-2 text-slate-900">
+                Fashion House
+              </h3>
+              <p class="text-gray-500 mt-2 text-sm leading-relaxed">
+                Modern tailored outfits, local luxury garment options, and
+                stylish lifestyle accessories.
+              </p>
+              <div
+                class="mt-4 pt-4 border-t border-slate-200/60 flex justify-between items-center"
+              >
+                <span class="text-xs font-medium text-slate-400"
+                  >Verified Partner</span
+                >
+                <span
+                  class="text-xs bg-blue-50 text-blue-600 font-medium px-2.5 py-1 rounded-md"
+                  >View Profile</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Technology -->
+          <div
+            data-biz-category="tech"
+            data-biz-name="tech solutions"
+            class="business-card bg-slate-50 rounded-3xl overflow-hidden border border-slate-100/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+          >
+            <div class="overflow-hidden h-56 relative">
+              <img
+                src="tech company.jpg.jpg"
+                alt="Tech Solutions development agency lab"
+                class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500"
+              />
+              <div
+                class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-xs font-bold text-slate-800 shadow-sm flex items-center gap-1"
+              >
+                <span class="text-amber-500"></span> 5.0
+              </div>
+            </div>
+
+            <div class="p-6">
+              <span
+                class="text-xs text-cyan-600 font-semibold uppercase tracking-wider"
+              >
+                Technology
+              </span>
+              <h3 class="text-xl font-bold mt-2 text-slate-900">
+                Tech Solutions
+              </h3>
+              <p class="text-gray-500 mt-2 text-sm leading-relaxed">
+                Innovative custom software development, modern web layouts, and
+                agile digital services.
+              </p>
+              <div
+                class="mt-4 pt-4 border-t border-slate-200/60 flex justify-between items-center"
+              >
+                <span class="text-xs font-medium text-slate-400"
+                  >Verified Partner</span
+                >
+                <span
+                  class="text-xs bg-blue-50 text-blue-600 font-medium px-2.5 py-1 rounded-md"
+                  >View Profile</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Beauty -->
+          <div
+            data-biz-category="beauty"
+            data-biz-name="beauty studio"
+            class="business-card bg-slate-50 rounded-3xl overflow-hidden border border-slate-100/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+          >
+            <div class="overflow-hidden h-56 relative">
+              <img
+                src="beautysaloon.jpg.jpg"
+                alt="Beauty Studio salon layout"
+                class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500"
+              />
+              <div
+                class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-xs font-bold text-slate-800 shadow-sm flex items-center gap-1"
+              >
+                <span class="text-amber-500"></span> 4.9
+              </div>
+            </div>
+
+            <div class="p-6">
+              <span
+                class="text-xs text-purple-600 font-semibold uppercase tracking-wider"
+              >
+                Beauty
+              </span>
+              <h3 class="text-xl font-bold mt-2 text-slate-900">
+                Beauty Studio
+              </h3>
+              <p class="text-gray-500 mt-2 text-sm leading-relaxed">
+                Relaxing aesthetic skin therapy treatments, haircare designs,
+                and luxury wellness solutions.
+              </p>
+              <div
+                class="mt-4 pt-4 border-t border-slate-200/60 flex justify-between items-center"
+              >
+                <span class="text-xs font-medium text-slate-400"
+                  >Verified Partner</span
+                >
+                <span
+                  class="text-xs bg-blue-50 text-blue-600 font-medium px-2.5 py-1 rounded-md"
+                  >View Profile</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Optional Live Search Empty Warning State placeholder element -->
+        <div
+          id="search-fallback-msg"
+          class="hidden text-center py-12 text-slate-400 text-lg"
+        >
+          No businesses found matching your target search query.
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT SECTION -->
+<section id="contact" class="py-24 bg-white reveal opacity-0 translate-y-10 transition-all duration-700 ease-out">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section Headers -->
+        <div class="text-center mb-16">
+            <span class="text-blue-600 font-bold uppercase tracking-wider text-sm">
+                Contact Us
+            </span>
+            <h2 class="text-3xl md:text-4xl font-bold mt-3 text-slate-900 tracking-tight">
+                Get In Touch
+            </h2>
+            <p class="text-gray-500 mt-4 max-w-2xl mx-auto text-base">
+                Have questions or want to register your business? We'd love to hear from you. Our local support team typically responds within 24 hours.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+
+            <!-- Left Box: Info Panel -->
+            <div class="bg-slate-50 p-8 md:p-10 rounded-3xl border border-slate-200/50">
+                <h3 class="text-2xl font-bold mb-8 text-slate-900">
+                    Contact Information
+                </h3>
+
+                <div class="space-y-8">
+                    <!-- Location Item -->
+                    <div class="flex gap-4 items-start group">
+                        <div class="p-3 bg-blue-50 text-blue-600 rounded-2xl group-hover:bg-blue-600 group-hover:text-white transition duration-300 shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm tracking-wide uppercase">Location</h4>
+                            <p class="text-gray-600 mt-1 leading-relaxed">
+                                Goruba Road, Katsina, Nigeria
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Phone Item -->
+                    <div class="flex gap-4 items-start group">
+                        <div class="p-3 bg-blue-50 text-blue-600 rounded-2xl group-hover:bg-blue-600 group-hover:text-white transition duration-300 shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm tracking-wide uppercase">Phone</h4>
+                            <p class="text-gray-600 mt-1 font-medium">
+                                +234 911 844 6809
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Email Item -->
+                    <div class="flex gap-4 items-start group">
+                        <div class="p-3 bg-blue-50 text-blue-600 rounded-2xl group-hover:bg-blue-600 group-hover:text-white transition duration-300 shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm tracking-wide uppercase">Email</h4>
+                            <p class="text-gray-600 mt-1 font-medium hover:text-blue-600 transition">
+                                <a href="mailto:info@findbiz.com">info@findbiz.com</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Box: Interactive Form -->
+            <form id="directory-contact-form" class="bg-slate-50 p-8 md:p-10 rounded-3xl border border-slate-200/50 space-y-5" novalidate>
+                <div>
+                    <label for="contact-name" class="sr-only">Your Name</label>
+                    <input
+                        id="contact-name"
+                        type="text"
+                        required
+                        placeholder="Your Name"
+                        class="w-full px-5 py-3.5 rounded-xl border border-slate-200 outline-none transition bg-white text-slate-900 focus:ring-4 focus:ring-blue-500/10 focus:border-blue-600"
+                    >
+                </div>
+
+                <div>
+                    <label for="contact-email" class="sr-only">Your Email Address</label>
+                    <input
+                        id="contact-email"
+                        type="email"
+                        required
+                        placeholder="Your Email"
+                        class="w-full px-5 py-3.5 rounded-xl border border-slate-200 outline-none transition bg-white text-slate-900 focus:ring-4 focus:ring-blue-500/10 focus:border-blue-600"
+                    >
+                </div>
+
+                <div>
+                    <label for="contact-biz-name" class="sr-only">Business Name</label>
+                    <input
+                        id="contact-biz-name"
+                        type="text"
+                        placeholder="Business Name (Optional)"
+                        class="w-full px-5 py-3.5 rounded-xl border border-slate-200 outline-none transition bg-white text-slate-900 focus:ring-4 focus:ring-blue-500/10 focus:border-blue-600"
+                    >
+                </div>
+
+                <div>
+                    <label for="contact-message" class="sr-only">Your Message</label>
+                    <textarea
+                        id="contact-message"
+                        rows="5"
+                        required
+                        placeholder="Your Message..."
+                        class="w-full px-5 py-3.5 rounded-xl border border-slate-200 outline-none transition bg-white text-slate-900 focus:ring-4 focus:ring-blue-500/10 focus:border-blue-600 resize-none"
+                    ></textarea>
+                </div>
+
+                <button
+                    type="submit"
+                    class="w-full bg-gradient-to-r from-blue-600 to-cyan-500 text-white py-4 rounded-xl font-semibold shadow-lg shadow-blue-500/10 hover:opacity-95 transition transform active:scale-[0.99]"
+                >
+                    Send Message
+                </button>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+    <script src="main.js"></script>
+  </body>
+</html>
